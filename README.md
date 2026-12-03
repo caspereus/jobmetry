@@ -1,3 +1,5 @@
+<img src=".github/readme-icon.png" alt="Jobmetry logo" width="120">
+
 # Jobmetry
 
 Track job applications and interviews in one place.
